@@ -35,8 +35,8 @@ O parâmetro `?produto=...` permite apontar anúncios diretamente para a página
 
 - **HTML + CSS + JavaScript puros**, num único ficheiro: `index.html`.
 - Sem build, sem dependências, sem framework nem backend.
-- Único recurso externo: a tipografia *Plus Jakarta Sans* (Google Fonts).
-- Imagens e vídeos estão embutidos no HTML como data URIs — por isso o `index.html` ocupa cerca de 20 MB. Para reduzir o peso, substituir por ficheiros separados em `assets/`.
+- Recursos externos: a tipografia *Plus Jakarta Sans* (Google Fonts) e o Meta Pixel.
+- Imagens e vídeos ficam em ficheiros separados na pasta `assets/`, referenciados a partir do `index.html`.
 
 ## Como abrir localmente
 
@@ -64,8 +64,9 @@ Tudo se edita em `index.html`:
 
 ```
 elaino-sit/
-├── index.html   # Site completo (HTML, CSS, JS, media e dados dos produtos)
-├── favicon.png  # Ícone do site (aba do navegador)
+├── index.html        # Site (HTML, CSS, JS e dados dos produtos)
+├── assets/           # Imagens (jpg, webp) e vídeos (mp4) usados no site
+├── favicon.png       # Ícone do site (aba do navegador)
 └── README.md
 ```
 
