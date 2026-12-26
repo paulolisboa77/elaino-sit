@@ -64,7 +64,9 @@ Tudo se edita em `index.html`:
 
 ```
 elaino-sit/
-└── index.html   # Site completo (HTML, CSS, JS, media e dados dos produtos)
+├── index.html   # Site completo (HTML, CSS, JS, media e dados dos produtos)
+├── favicon.png  # Ícone do site (aba do navegador)
+└── README.md
 ```
 
 ## Contactos da marca
